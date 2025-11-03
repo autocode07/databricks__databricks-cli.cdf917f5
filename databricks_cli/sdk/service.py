@@ -1537,10 +1537,3 @@ class ReposService(object):
         if path is not None:
             _data['path'] = path
         return self.client.perform_query('POST', '/repos', data=_data, headers=headers)
-
-    def delete_repo(self, id, headers=None):
-        _data = {}
-
-        return self.client.perform_query(
-            'DELETE', '/repos/{id}'.format(id=id), data=_data, headers=headers
-        )
