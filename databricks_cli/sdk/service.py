@@ -815,7 +815,7 @@ class ManagedLibraryService(object):
         )
 
 
-class DbfsService(object):
+class DbfsService():
     def __init__(self, client):
         self.client = client
 
